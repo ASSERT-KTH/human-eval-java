@@ -393,7 +393,7 @@
     "SELECT_WORDS": [
         "initialization modification"
     ],
-    "GET_CLOSET_VOWEL": [
+    "GET_CLOSEST_VOWEL": [
         "loop condition modification"
     ],
     "MATCH_PARENS": [
